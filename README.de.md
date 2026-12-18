@@ -6,9 +6,11 @@
 
 Was startet beim Anmelden? Was steht im Startmenü? Wie verhält sich der PC beim Spielen? CandyTweak verbindet 98 integrierte Anpassungen mit App-Verwaltung und wiederverwendbaren Profilen. Vor dem Anwenden kannst du die Auswahl in Ruhe prüfen.
 
-**[CandyTweak für Windows herunterladen](https://github.com/CandyManHype/CandyTweaks/releases/latest/download/CandyTweaks-Setup.exe)**  ·  [Aktuelle Version](https://github.com/CandyManHype/CandyTweaks/releases/latest)  ·  **[Feedback geben](https://github.com/CandyManHype/CandySuite/issues/new?title=%5BCandyTweak%5D%20)**
+**[CandyTweak für Windows herunterladen](https://github.com/CandyManHype/CandyTweaks/releases/latest/download/CandyTweaks-Setup.exe)**  ·  [Aktuelle Version](https://github.com/CandyManHype/CandyTweaks/releases/latest)  ·  **[Feedback geben](https://github.com/CandyManHype/CandyHub/issues/new?title=%5BCandyTweak%5D%20)**
 
 ![Übersicht mit drei Startprofilen und dem aktuellen Systemzustand](docs/profile.png)
+
+*Die Bilder zeigen Beispielkonfigurationen. Die aktuelle Version findest du unter [Releases](https://github.com/CandyManHype/CandyTweaks/releases/latest).*
 
 *Beispielansicht. Die Zahl der sichtbaren Anpassungen hängt von der Windows-Version, deiner Hardware und der Anzeige erweiterter Optionen ab.*
 
@@ -37,7 +39,7 @@ Bei einer größeren Einrichtung helfen die Profile für empfohlene Anpassungen,
 
 ## Katalog
 
-Hier findest du alle 98 integrierten Optionen der Version 2.0.0. Die Verfügbarkeit hängt von Edition, Windows-Version und Hardware ab. Die Akku-Prozentanzeige braucht beispielsweise einen Akku und eine passende Windows-11-Version. Wähle einzelne Optionen und prüfe ihre Wirkung.
+Hier findest du alle 98 integrierten Optionen der Version 2.0.1. Die Verfügbarkeit hängt von Edition, Windows-Version und Hardware ab. Die Akku-Prozentanzeige braucht beispielsweise einen Akku und eine passende Windows-11-Version. Wähle einzelne Optionen und prüfe ihre Wirkung.
 
 <details>
 <summary><strong>Privatsphäre (35)</strong></summary>
@@ -161,21 +163,21 @@ Hier findest du alle 98 integrierten Optionen der Version 2.0.0. Die Verfügbark
 
 </details>
 
-**Zum Dateinamen.** Die App heißt CandyTweak. Aus Kompatibilitätsgründen heißen Repository und Installer weiterhin CandyTweaks. Bei Testständen mit einer höheren Versionsnummer als 2.0.0 führt die Updatefunktion kein automatisches Downgrade durch. Prüfe nach manueller Installation die angezeigte Version.
+**Zum Dateinamen.** Die App heißt CandyTweak. Aus Kompatibilitätsgründen heißen Repository und Installer weiterhin CandyTweaks. Bei Testständen mit einer höheren Versionsnummer als 2.0.1 führt die Updatefunktion kein automatisches Downgrade durch. Prüfe nach manueller Installation die angezeigte Version.
 
 ## Installation und Lizenz
 
-Starte **CandyTweaks-Setup.exe** und öffne CandyTweak im Windows-Startmenü. Du kannst CandyTweak eigenständig oder über [CandySuite](https://github.com/CandyManHype/CandySuite/blob/main/README.de.md) installieren. Die Oberfläche startet auf Englisch. Unter **Settings** kannst du Deutsch wählen.
+Starte **CandyTweaks-Setup.exe** und öffne CandyTweak im Windows-Startmenü. Du kannst CandyTweak eigenständig oder über [CandyHub](https://github.com/CandyManHype/CandyHub/blob/main/README.de.md) installieren. Die Oberfläche startet auf Englisch. Unter **Settings** kannst du Deutsch wählen.
 
 - **Einzellizenz** – Aktiviere deinen Schlüssel direkt in der jeweiligen App. Bisherige Einzelschlüssel bleiben gültig.
-- **Suite-Lizenz** – Öffne in CandySuite **Lizenz verwalten**, gib deinen Schlüssel mit dem Anfang `CSU-` ein und wähle **Offline aktivieren**. Starte bereits geöffnete Apps neu. Der Schlüssel gilt für alle drei Apps auf diesem PC im selben Windows-Konto.
+- **CandyHub-Lizenz** – Öffne in CandyHub **Lizenz verwalten**, gib deinen Schlüssel mit dem Anfang `CSU-` ein und wähle **Offline aktivieren**. Starte bereits geöffnete Apps neu. Der Schlüssel gilt für alle drei Apps auf diesem PC im selben Windows-Konto.
 - **Noch kein Schlüssel?** Nutze die Anfrage im Freischaltfenster der jeweiligen App. Teile deine PC-Kennung nur privat. Für einen erneuten Download auf demselben PC brauchst du keinen neuen Schlüssel.
 
 Die Updateprüfung unter dem Logo ruft die Version von GitHub ab. Die App prüft die Signatur der Versionsdaten und die Prüfsumme des Downloads.
 
 ## Was würdest du ändern?
 
-**[Feedback geben](https://github.com/CandyManHype/CandySuite/issues/new?title=%5BCandyTweak%5D%20)** · [Bisherige Meldungen](https://github.com/CandyManHype/CandySuite/issues)
+**[Feedback geben](https://github.com/CandyManHype/CandyHub/issues/new?title=%5BCandyTweak%5D%20)** · [Bisherige Meldungen](https://github.com/CandyManHype/CandyHub/issues)
 
 Welche Einstellung oder welches Profil hast du auf welcher Windows-Version verwendet? Was änderte sich beim Anwenden und hat das Zurücksetzen funktioniert? Gib bitte auch die App-Version an.
 
@@ -183,4 +185,4 @@ Welche Einstellung oder welches Profil hast du auf welcher Windows-Version verwe
 
 ---
 
-[CandySuite](https://github.com/CandyManHype/CandySuite/blob/main/README.de.md)  ·  [CandyTool](https://github.com/CandyManHype/CandyTool/blob/main/README.de.md)  ·  [CandyRacing](https://github.com/CandyManHype/CandyRacing/blob/main/README.de.md)
+[CandyHub](https://github.com/CandyManHype/CandyHub/blob/main/README.de.md)  ·  [CandyTool](https://github.com/CandyManHype/CandyTool/blob/main/README.de.md)  ·  [CandyRacing](https://github.com/CandyManHype/CandyRacing/blob/main/README.de.md)

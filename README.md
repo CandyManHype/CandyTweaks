@@ -6,9 +6,11 @@
 
 Choose what opens with Windows, what appears in Start and how your PC behaves while you play. CandyTweak brings 98 built-in adjustments, app management and reusable profiles together. Review a proposed setup before it changes your PC.
 
-**[Download CandyTweak for Windows](https://github.com/CandyManHype/CandyTweaks/releases/latest/download/CandyTweaks-Setup.exe)**  ·  [Latest release](https://github.com/CandyManHype/CandyTweaks/releases/latest)  ·  **[Give feedback](https://github.com/CandyManHype/CandySuite/issues/new?title=%5BCandyTweak%5D%20)**
+**[Download CandyTweak for Windows](https://github.com/CandyManHype/CandyTweaks/releases/latest/download/CandyTweaks-Setup.exe)**  ·  [Latest release](https://github.com/CandyManHype/CandyTweaks/releases/latest)  ·  **[Give feedback](https://github.com/CandyManHype/CandyHub/issues/new?title=%5BCandyTweak%5D%20)**
 
 ![CandyTweak overview with three starting profiles and a summary of the current system](docs/profile.png)
+
+*Screenshots show example configurations. For the current version, see [Releases](https://github.com/CandyManHype/CandyTweaks/releases/latest).*
 
 *Example overview. The visible count depends on your Windows version, hardware and whether advanced options are shown.*
 
@@ -37,7 +39,7 @@ For a bigger setup, choose **Recommended**, **Gaming PC** or **Privacy only**. S
 
 ## Catalogue
 
-All 98 built-in options in version 2.0.0 are listed below. Availability varies by edition, Windows build and hardware. For example, the battery percentage needs a supported Windows 11 build and a battery. These are individual choices. Start with a few and check their effect.
+All 98 built-in options in version 2.0.1 are listed below. Availability varies by edition, Windows build and hardware. For example, the battery percentage needs a supported Windows 11 build and a battery. These are individual choices. Start with a few and check their effect.
 
 <details>
 <summary><strong>Privacy (35)</strong></summary>
@@ -161,21 +163,21 @@ All 98 built-in options in version 2.0.0 are listed below. Availability varies b
 
 </details>
 
-**About the filename.** The app is called CandyTweak. The repository and installer keep the name CandyTweaks for compatibility. If you have a pre-release build numbered above 2.0.0, the updater will not downgrade it automatically. Check the version after installing manually.
+**About the filename.** The app is called CandyTweak. The repository and installer keep the name CandyTweaks for compatibility. If you have a pre-release build numbered above 2.0.1, the updater will not downgrade it automatically. Check the version after installing manually.
 
 ## Installation and licensing
 
-Run **CandyTweaks-Setup.exe** and open CandyTweak from the Windows Start menu. You can install CandyTweak on its own or through [CandySuite](https://github.com/CandyManHype/CandySuite). English is the default. You can switch to German in **Settings**.
+Run **CandyTweaks-Setup.exe** and open CandyTweak from the Windows Start menu. You can install CandyTweak on its own or through [CandyHub](https://github.com/CandyManHype/CandyHub). English is the default. You can switch to German in **Settings**.
 
 - **Individual key** – Activate it in the app it belongs to. Existing individual keys still work.
-- **Suite key** – Open **Manage licence** in CandySuite, enter your `CSU-` key and choose **Activate offline**. Restart any open apps. One key covers all three apps on this PC under the same Windows account.
+- **CandyHub key** – Open **Manage licence** in CandyHub, enter your `CSU-` key and choose **Activate offline**. Restart any open apps. One key covers all three apps on this PC under the same Windows account.
 - **Need a key?** Use the request option in the app’s activation window. Share your PC ID privately. Downloading the installer again on the same PC does not require another key.
 
 Choose **Check for updates** below the logo to check GitHub. The app verifies the signature on the release information and checks the downloaded file against its checksum.
 
 ## What would you change?
 
-**[Give feedback](https://github.com/CandyManHype/CandySuite/issues/new?title=%5BCandyTweak%5D%20)** · [Browse existing reports](https://github.com/CandyManHype/CandySuite/issues)
+**[Give feedback](https://github.com/CandyManHype/CandyHub/issues/new?title=%5BCandyTweak%5D%20)** · [Browse existing reports](https://github.com/CandyManHype/CandyHub/issues)
 
 Which setting or profile did you use, on which Windows build? Mention what changed after applying it and whether undo worked. Please include the app version.
 
@@ -183,4 +185,4 @@ Which setting or profile did you use, on which Windows build? Mention what chang
 
 ---
 
-[CandySuite](https://github.com/CandyManHype/CandySuite)  ·  [CandyTool](https://github.com/CandyManHype/CandyTool)  ·  [CandyRacing](https://github.com/CandyManHype/CandyRacing)
+[CandyHub](https://github.com/CandyManHype/CandyHub)  ·  [CandyTool](https://github.com/CandyManHype/CandyTool)  ·  [CandyRacing](https://github.com/CandyManHype/CandyRacing)
